@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+         http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- ========================================================== -->
+    <!-- IDENTIFICATION DU PROJET (CONFORME AU SUJET)              -->
+    <!-- ========================================================== -->
+    <groupId>sn.l2gl.lama</groupId>     <!-- ← Ton prénom -->
+    <artifactId>daara</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>jar</packaging>
+
+    <!-- ========================================================== -->
+    <!-- PROPRIÉTÉS                                                -->
+    <!-- ========================================================== -->
+    <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <!-- ========================================================== -->
+    <!-- DÉPENDANCES                                               -->
+    <!-- ========================================================== -->
+    <dependencies>
+
+        <!-- ========================================================
+             HIBERNATE CORE (JPA)
+             Version compatible avec Java 25
+             ======================================================== -->
+        <dependency>
+            <groupId>org.hibernate.orm</groupId>
+            <artifactId>hibernate-core</artifactId>
+            <version>6.6.5.Final</version>
+        </dependency>
+
+        <!-- ========================================================
+             JAKARTA PERSISTENCE API
+             Nécessaire pour les annotations JPA (@Entity, @Id, etc.)
+             ======================================================== -->
+        <dependency>
+            <groupId>jakarta.persistence</groupId>
+            <artifactId>jakarta.persistence-api</artifactId>
+            <version>3.2.0</version>
+        </dependency>
+
+        <!-- ========================================================
+             PILOTE JDBC POUR MYSQL
+             Permet à Java de se connecter à MySQL
+             ======================================================== -->
+        <dependency>
+            <groupId>com.mysql</groupId>
+            <artifactId>mysql-connector-j</artifactId>
+            <version>9.1.0</version>
+        </dependency>
+
+        <!-- ========================================================
+             LOMBOK (génération automatique de getters/setters)
+             Réduit le code boilerplate dans les entités
+             ======================================================== -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>1.18.36</version>
+            <scope>provided</scope>
+        </dependency>
+
+        <!-- ========================================================
+             SLF4J SIMPLE (logger pour Hibernate)
+             Hibernate a besoin d'un logger pour afficher les messages
+             ======================================================== -->
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-simple</artifactId>
+            <version>2.0.16</version>
+        </dependency>
+
+    </dependencies>
+
+</project>
